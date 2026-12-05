@@ -101,3 +101,5 @@ Ces commandes sont à exécuter dans le dossier `roadscan/`, qui contient `packa
    ```
    Le fichier `public/models/best.onnx` pèse environ 42,7 Mo, donc moins de 100 Mo : il passe sur GitHub sans Git LFS.
 2. Sur [vercel.com](https://vercel.com), je clique sur **Add New Project**, j'importe mon dépôt, je vérifie que le framework détecté est **Next.js**, puis je clique sur **Deploy**.
+
+vercel curl https://roadscan-rho.vercel.app
